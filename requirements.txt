@@ -1,0 +1,8 @@
+torch>=2.2
+numpy>=1.26
+PyYAML>=6.0
+# optional, for the real pipeline:
+# open_clip_torch>=2.24    # CLIP/StreetCLIP backbones (the OSV-5M baselines fine-tune these)
+# transformers>=4.40       # GeoCLIP-style location encoder variants, VLM evidence layer
+# faiss-cpu>=1.8           # retrieval index at 5M scale
+# wandb>=0.17              # run tracking

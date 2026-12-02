@@ -1,0 +1,40 @@
+# 1-minute smoke config: proves the code paths, produces numbers that mean nothing.
+task: geolocation
+
+data:
+  root: data/smoke
+  n_images: 240
+  image_size: 48
+  images_per_user: 4
+  seed: 0
+
+split:
+  group: city
+  test_frac: 0.25
+  val_frac: 0.15
+  buffer_km: 10.0
+  seed: 0
+
+model:
+  width: 8
+  emb: 32
+  offset_deg: 0.05
+  frozen_encoder: false
+  contrastive:
+    enabled: true
+    weight: 0.5
+    temperature: 0.07
+
+train:
+  epochs: 2
+  batch_size: 16
+  lr: 0.003
+  weight_decay: 0.01
+  grad_clip: 5.0
+  geo_weight: 0.1
+  geo_warmup_epochs: 1
+  num_workers: 0
+
+eval:
+  conformal_alpha: 0.1
+  retrieval_k: 5

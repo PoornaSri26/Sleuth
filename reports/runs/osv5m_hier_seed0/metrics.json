@@ -1,0 +1,111 @@
+{
+  "best_epoch": 9,
+  "best_val_mean_km": 7552.651251250109,
+  "caveat": "synthetic sanity data unless data.root points at OSV-5M",
+  "config": "configs/osv5m_hierarchical.yaml",
+  "flags": {
+    "contrastive": false,
+    "frozen_encoder": true
+  },
+  "git_commit": "c6688c4",
+  "history": [
+    {
+      "epoch": 1,
+      "train_geo_km": 7133.038302951389,
+      "train_loss": 15.616466257307264,
+      "val_geoscore": 44.08543242669283,
+      "val_mean_km": 8674.134759373765
+    },
+    {
+      "epoch": 2,
+      "train_geo_km": 7120.864935980902,
+      "train_loss": 15.415798558129204,
+      "val_geoscore": 37.22810388498738,
+      "val_mean_km": 8823.363706869282
+    },
+    {
+      "epoch": 3,
+      "train_geo_km": 6932.951687282986,
+      "train_loss": 14.458881537119547,
+      "val_geoscore": 20.866709601455934,
+      "val_mean_km": 9319.57820901581
+    },
+    {
+      "epoch": 4,
+      "train_geo_km": 6602.098931206598,
+      "train_loss": 12.88295136557685,
+      "val_geoscore": 30.482502023078123,
+      "val_mean_km": 8974.982763208287
+    },
+    {
+      "epoch": 5,
+      "train_geo_km": 5925.31243218316,
+      "train_loss": 10.815258502960205,
+      "val_geoscore": 44.27852791579263,
+      "val_mean_km": 8444.277897621514
+    },
+    {
+      "epoch": 6,
+      "train_geo_km": 5212.820665147569,
+      "train_loss": 9.2069304784139,
+      "val_geoscore": 82.50506887232697,
+      "val_mean_km": 8088.3993391634185
+    },
+    {
+      "epoch": 7,
+      "train_geo_km": 4960.934963650174,
+      "train_loss": 8.468955728742811,
+      "val_geoscore": 73.52830790217828,
+      "val_mean_km": 7811.731096447511
+    },
+    {
+      "epoch": 8,
+      "train_geo_km": 4640.680311414931,
+      "train_loss": 7.816500610775417,
+      "val_geoscore": 97.93139376781183,
+      "val_mean_km": 7604.827091950764
+    },
+    {
+      "epoch": 9,
+      "train_geo_km": 4604.3531494140625,
+      "train_loss": 7.792309204737346,
+      "val_geoscore": 92.29100764829572,
+      "val_mean_km": 7552.651251250109
+    },
+    {
+      "epoch": 10,
+      "train_geo_km": 4572.559665256076,
+      "train_loss": 7.691969288720025,
+      "val_geoscore": 89.63152173540733,
+      "val_mean_km": 7703.244092520313
+    }
+  ],
+  "n": {
+    "test": 159,
+    "train": 550,
+    "val": 85
+  },
+  "n_params": 283848,
+  "run_id": "osv5m_hier_seed0",
+  "seed": 0,
+  "split_hashes": {
+    "test": "2b26d5c017f85559b466fda987e89fca8ec72ac3",
+    "train": "1be603735a42500838271c3c0a2ba06ed9bf71e1",
+    "val": "4e564843f33685ba860d7e76b06ccc04555fe458"
+  },
+  "split_manifest": "splits/split.json",
+  "test": {
+    "acc@200km": 0.0,
+    "acc@2500km": 0.1069182389937107,
+    "acc@25km": 0.0,
+    "acc@750km": 0.018867924528301886,
+    "city_acc": 0.0,
+    "country_acc": 0.6477987421383647,
+    "geoscore": 413.38644321186007,
+    "mean_km": 5670.9792768109055,
+    "median_km": 5214.542583263336,
+    "n": 159,
+    "region_acc": 0.06289308176100629
+  },
+  "wall_seconds": 10.2
+}

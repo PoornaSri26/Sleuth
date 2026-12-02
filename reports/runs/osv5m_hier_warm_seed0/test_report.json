@@ -1,0 +1,92 @@
+{
+  "by_country": [
+    {
+      "country": "AUS",
+      "geoscore": 125.68169899838995,
+      "mean_km": 6499.238089077844,
+      "median_km": 6334.82372767159,
+      "n": 62
+    },
+    {
+      "country": "BRA",
+      "geoscore": 398.0530783440435,
+      "mean_km": 4021.864961147229,
+      "median_km": 4027.5049875139284,
+      "n": 18
+    },
+    {
+      "country": "CAN",
+      "geoscore": 197.65445503694727,
+      "mean_km": 4878.893332298496,
+      "median_km": 4870.741504254112,
+      "n": 12
+    },
+    {
+      "country": "EGY",
+      "geoscore": 1904.4392859712257,
+      "mean_km": 1954.9330746500823,
+      "median_km": 1348.3442475150641,
+      "n": 20
+    },
+    {
+      "country": "IDN",
+      "geoscore": 14.87743909770028,
+      "mean_km": 9824.080026205289,
+      "median_km": 9903.485070947983,
+      "n": 21
+    },
+    {
+      "country": "IND",
+      "geoscore": 210.98005504952872,
+      "mean_km": 5009.889869532862,
+      "median_km": 5165.849367668519,
+      "n": 24
+    },
+    {
+      "country": "KEN",
+      "geoscore": 2467.3185002422565,
+      "mean_km": 1075.4776448869918,
+      "median_km": 1075.4776448869918,
+      "n": 2
+    }
+  ],
+  "caveat": "synthetic sanity data unless data.root points at OSV-5M",
+  "conformal": {
+    "alpha": 0.1,
+    "coverage": 0.7735849056603774,
+    "mean_set_size": 35.534591194968556,
+    "median_set_size": 38.0,
+    "note": "coverage is empirical on the test split; report it next to set size, because coverage alone is trivial to inflate with huge sets",
+    "quantile": 0.9999287128448486,
+    "singleton_rate": 0.0,
+    "target_coverage": 0.9
+  },
+  "distance": {
+    "acc@200km": 0.0,
+    "acc@2500km": 0.1069182389937107,
+    "acc@25km": 0.0,
+    "acc@750km": 0.018867924528301886,
+    "city_acc": 0.0,
+    "country_acc": 0.6477987421383647,
+    "geoscore": 413.38644321186007,
+    "mean_km": 5670.9792768109055,
+    "median_km": 5214.542583263336,
+    "n": 159,
+    "region_acc": 0.06289308176100629
+  },
+  "encoder_for_retrieval": "same encoder as the model (fine-tuning may hurt it -- check against a frozen-encoder index before claiming a gain)",
+  "n_test": 159,
+  "retrieval": {
+    "acc@200km": 0.14465408805031446,
+    "acc@2500km": 0.7358490566037735,
+    "acc@25km": 0.0,
+    "acc@750km": 0.5094339622641509,
+    "geoscore": 2523.3113480900074,
+    "k": 5,
+    "kind": "retrieval (kNN over train embeddings)",
+    "mean_km": 2295.7041096479843,
+    "median_km": 747.1148277968967,
+    "n": 159
+  },
+  "run_id": "osv5m_hier_warm_seed0"
+}

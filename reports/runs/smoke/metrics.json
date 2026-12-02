@@ -1,0 +1,55 @@
+{
+  "best_epoch": 1,
+  "best_val_mean_km": 9335.43135974518,
+  "caveat": "synthetic sanity data unless data.root points at OSV-5M",
+  "config": "configs/smoke.yaml",
+  "flags": {
+    "contrastive": true,
+    "frozen_encoder": false
+  },
+  "git_commit": "c6688c4",
+  "history": [
+    {
+      "epoch": 1,
+      "train_geo_km": 6888.230685763889,
+      "train_loss": 10.915277163187662,
+      "val_geoscore": 27.3721027436059,
+      "val_mean_km": 9335.43135974518
+    },
+    {
+      "epoch": 2,
+      "train_geo_km": 6879.899576822917,
+      "train_loss": 10.276756710476345,
+      "val_geoscore": 26.7040677576676,
+      "val_mean_km": 9365.780225819188
+    }
+  ],
+  "n": {
+    "test": 61,
+    "train": 141,
+    "val": 32
+  },
+  "n_params": 23112,
+  "run_id": "smoke",
+  "seed": 0,
+  "split_hashes": {
+    "test": "2f74c950631615591b17636523cbde56be2eed8c",
+    "train": "fd7baf4388a0fb8ac943a05e71aab602ca43305a",
+    "val": "f1d5409307f5048f6c12957bcb3bf7fbb2eab2b2"
+  },
+  "split_manifest": "splits/split.json",
+  "test": {
+    "acc@200km": 0.0,
+    "acc@2500km": 0.09836065573770492,
+    "acc@25km": 0.0,
+    "acc@750km": 0.0,
+    "city_acc": 0.0,
+    "country_acc": 0.06557377049180328,
+    "geoscore": 248.44417688230254,
+    "mean_km": 8532.70219793064,
+    "median_km": 9717.639061444052,
+    "n": 61,
+    "region_acc": 0.0
+  },
+  "wall_seconds": 0.8
+}

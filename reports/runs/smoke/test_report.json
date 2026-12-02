@@ -1,0 +1,92 @@
+{
+  "by_country": [
+    {
+      "country": "AUS",
+      "geoscore": 1.5830873537023478,
+      "mean_km": 12044.120580888102,
+      "median_km": 11943.526902630303,
+      "n": 18
+    },
+    {
+      "country": "BRA",
+      "geoscore": 7.483585315419243,
+      "mean_km": 9709.2913615031,
+      "median_km": 9707.64396715133,
+      "n": 7
+    },
+    {
+      "country": "CAN",
+      "geoscore": 5.034485199429129,
+      "mean_km": 10300.985916523487,
+      "median_km": 10301.46308066231,
+      "n": 10
+    },
+    {
+      "country": "EGY",
+      "geoscore": 2532.209425232252,
+      "mean_km": 1015.5595007569235,
+      "median_km": 1017.83350825304,
+      "n": 4
+    },
+    {
+      "country": "IDN",
+      "geoscore": 7.935198201921348,
+      "mean_km": 9621.89120165558,
+      "median_km": 9626.30072274482,
+      "n": 5
+    },
+    {
+      "country": "IND",
+      "geoscore": 169.8648401134205,
+      "mean_km": 5078.403585830683,
+      "median_km": 5332.975063306777,
+      "n": 15
+    },
+    {
+      "country": "KEN",
+      "geoscore": 1153.6914873058327,
+      "mean_km": 2189.008561630338,
+      "median_km": 2189.008561630338,
+      "n": 2
+    }
+  ],
+  "caveat": "synthetic sanity data unless data.root points at OSV-5M",
+  "conformal": {
+    "alpha": 0.1,
+    "coverage": 0.8360655737704918,
+    "mean_set_size": 39.114754098360656,
+    "median_set_size": 39.0,
+    "note": "coverage is empirical on the test split; report it next to set size, because coverage alone is trivial to inflate with huge sets",
+    "quantile": 0.9788370132446289,
+    "singleton_rate": 0.0,
+    "target_coverage": 0.9
+  },
+  "distance": {
+    "acc@200km": 0.0,
+    "acc@2500km": 0.09836065573770492,
+    "acc@25km": 0.0,
+    "acc@750km": 0.0,
+    "city_acc": 0.0,
+    "country_acc": 0.06557377049180328,
+    "geoscore": 248.44417688230254,
+    "mean_km": 8532.70219793064,
+    "median_km": 9717.639061444052,
+    "n": 61,
+    "region_acc": 0.0
+  },
+  "encoder_for_retrieval": "same encoder as the model (fine-tuning may hurt it -- check against a frozen-encoder index before claiming a gain)",
+  "n_test": 61,
+  "retrieval": {
+    "acc@200km": 0.03278688524590164,
+    "acc@2500km": 0.5081967213114754,
+    "acc@25km": 0.0,
+    "acc@750km": 0.2459016393442623,
+    "geoscore": 1631.5782839919739,
+    "k": 5,
+    "kind": "retrieval (kNN over train embeddings)",
+    "mean_km": 4143.6811155173145,
+    "median_km": 1492.7875173714199,
+    "n": 61
+  },
+  "run_id": "smoke"
+}
